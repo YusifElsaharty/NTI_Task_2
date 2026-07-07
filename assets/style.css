@@ -1,0 +1,33 @@
+h1{
+    color: red;
+}
+h3{
+    color: blue;
+}
+p{
+    color: green;
+}
+img{
+    width: 230px;
+    height: 230px;
+}
+form{
+    color: darkmagenta;
+}
+.name{
+    margin: 5px;
+}
+.email{
+    margin: 5px;
+}
+.message{
+    margin: 5px;
+}
+
+*{
+    text-align: center;
+    /* margin: auto; */
+}
+button:hover{
+    background-color: lightblue;
+}
